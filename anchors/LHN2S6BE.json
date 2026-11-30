@@ -1,0 +1,32 @@
+{
+  "schema": "prorealalgos.audit-attestation.v1",
+  "trade_ref": "LHN2S6BE",
+  "close_ref": "LHN2S6BE",
+  "attested_at": "2026-11-30T12:31:20Z",
+  "hash": "8e3a58b4e2f87a69994bdc087a570d87f54a228741bc86dfb10eba18139da5d9",
+  "hash_algorithm": "sha256",
+  "leaf_format": "sha256(canonical receipt JSON, UTF-8 bytes)",
+  "receipt": {
+    "v": 1,
+    "trade": "LHN2S6BE",
+    "algo": "Prime SP500 M3",
+    "side": "SHORT",
+    "entry": {
+      "time": "2026-11-30T10:03:00Z",
+      "level": 7324.63,
+      "order_ref": "LHN2S6BE"
+    },
+    "exit": {
+      "time": "2026-11-30T12:27:00Z",
+      "level": 7333.38,
+      "order_ref": "LHN2S6BE"
+    },
+    "costs": {
+      "entry_spread": -0.6,
+      "exit_spread": -0.6,
+      "overnight": 0.0
+    },
+    "net": -26.25,
+    "currency": "€"
+  }
+}
