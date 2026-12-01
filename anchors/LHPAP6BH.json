@@ -1,0 +1,32 @@
+{
+  "schema": "prorealalgos.audit-attestation.v1",
+  "trade_ref": "LHPAP6BH",
+  "close_ref": "LHPAP6BH",
+  "attested_at": "2026-12-01T15:16:20Z",
+  "hash": "5e280f18146cc91f0d1383d2b7b6df58d7fe9259884f30e69c21bb1ca9ec81cb",
+  "hash_algorithm": "sha256",
+  "leaf_format": "sha256(canonical receipt JSON, UTF-8 bytes)",
+  "receipt": {
+    "v": 1,
+    "trade": "LHPAP6BH",
+    "algo": "Prime SP500 M3",
+    "side": "LONG",
+    "entry": {
+      "time": "2026-11-30T12:27:00Z",
+      "level": 7333.94,
+      "order_ref": "LHPAP6BH"
+    },
+    "exit": {
+      "time": "2026-12-01T15:14:34Z",
+      "level": 7354.35,
+      "order_ref": "LHPAP6BH"
+    },
+    "costs": {
+      "entry_spread": -0.6,
+      "exit_spread": -0.6,
+      "overnight": 8.1
+    },
+    "net": 69.33,
+    "currency": "€"
+  }
+}
